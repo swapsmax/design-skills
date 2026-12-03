@@ -4,21 +4,20 @@ This skill gets Claude Code to keep one HTML page per project. The page sets out
 
 ## Install (about 2 minutes)
 
-1. Open Claude Code (the Code tab in the Claude desktop app, or `claude` in Terminal) and paste:
+Open Claude Code (the Code tab in the Claude desktop app, or `claude` in Terminal), then copy this, paste it in and press Enter:
 
-   > Install the design-record skill from https://github.com/swapsmax/design-skills as a personal skill. Download the repo into a temporary folder, then copy its skills/design-record folder so the files end up at ~/.claude/skills/design-record/SKILL.md. Don't change any of the files. Then delete the temporary folder and show me the contents of ~/.claude/skills/design-record.
+```text
+Install the design-record skill for me as a personal Claude Code skill.
+1. Download https://github.com/swapsmax/design-skills/archive/refs/heads/main.tar.gz into a new temporary folder and unpack it there.
+2. Copy the skills/design-record folder from it to ~/.claude/skills/design-record, so that the file ~/.claude/skills/design-record/SKILL.md exists. If ~/.claude/skills/design-record already exists, ask me before replacing it.
+3. Don't change any of the files.
+4. Delete the temporary folder.
+5. Show me the files in ~/.claude/skills/design-record.
+```
 
-2. Start a **new** session. Skills load when a session starts.
-3. Check it worked: ask "What skills do you have for design records?" Claude should name `design-record`.
+Then start a **new** session, because skills load when a session starts.
 
-## Optional: make it automatic
-
-Out of the box, Claude uses the skill when what you're doing sounds like project work. To make it remember every time, paste this once:
-
-> Add this to my personal ~/.claude/CLAUDE.md (create the file if needed, don't change anything else in it):
->
-> ## Design records
-> When I'm doing design work on a project, use the design-record skill: find the project's design record (or offer to start one) and keep it up to date as we learn things. Tell me in one line what you changed.
+[INSTALL.md](INSTALL.md) has prompts to check it worked, make Claude use it every time, update it, remove it, and fix problems.
 
 ## Using it
 
