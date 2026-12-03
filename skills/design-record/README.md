@@ -8,8 +8,6 @@ This skill gets Claude Code to keep one HTML page per project. The page sets out
 
    > Install the design-record skill from https://github.com/swapsmax/design-skills as a personal skill. Download the repo into a temporary folder, then copy its skills/design-record folder so the files end up at ~/.claude/skills/design-record/SKILL.md. Don't change any of the files. Then delete the temporary folder and show me the contents of ~/.claude/skills/design-record.
 
-   Got the skill as a zip instead? Use: "Install the Claude Code skill from ~/Downloads/design-record.zip as a personal skill, so the files end up at ~/.claude/skills/design-record/SKILL.md (one folder, not nested twice). Don't change any of the files."
-
 2. Start a **new** session. Skills load when a session starts.
 3. Check it worked: ask "What skills do you have for design records?" Claude should name `design-record`.
 
